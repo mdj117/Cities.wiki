@@ -20,12 +20,16 @@ Welcome to the Cities Test Plan wiki!
 1. Run the game
 2. Use this as your seed ZXF3TOVp3yhvFgv35pTXP1dCHXe3jD62
 3. Take a screenshot of different buildings
+4. Create a new issue on the module on github
+5. Upload the images to that issue
 
 ##Test: Static Cities Roads
 1. Run the game
 2. Use this as your seed ZXF3TOVp3yhvFgv35pTXP1dCHXe3jD62
 3. Follow the roads and check if they lead to a new town
 4. Take a screenshot of the new town and its name
+5. Create a new issue on the module on github
+6. Upload the images to that issue
 
 #Dynamic Cities
 
@@ -57,7 +61,7 @@ Welcome to the Cities Test Plan wiki!
 1. Run the game
 2. Use this seed yDwJHXSkqpr3gfvgtWtRtuOO5it8X5Yy
 3. Walk over to a city
-4. Set world time dilation to 100 by using setTimeDilation 100 in the command prompt
+4. Set world time dilation to 100 by using setTimeDilation 100 in the in game console
 5. Check if world population increases
 6. Monitor population increase for 7 day cycles
 7. After 7 day cycles it should be 21806
@@ -71,14 +75,14 @@ Welcome to the Cities Test Plan wiki!
 ##Test: Dynamic Cities Minimap (Visible)
 1. Run the game
 2. Use this seed yDwJHXSkqpr3gfvgtWtRtuOO5it8X5Yy
-3. Walk over to a city
+3. Walk over to a city at x(-225.89091) y(54.236347) z(-150.65865)
 4. Check if the blue circle is visible on the minimap where the city should be
 5. Check if the blue circle increases over time (2 day cycles atleast)
 
 ##Test: Dynamic Cities Minimap (Zooming)
 1. Run the game
 2. Use this seed yDwJHXSkqpr3gfvgtWtRtuOO5it8X5Yy
-3. Walk over to a city
+3. Walk over to a city at x(-225.89091) y(54.236347) z(-150.65865)
 4. Check if the blue circle is visible on the minimap where the city should be
 5. Check if the blue circle increases over time (2 day cycles atleast)
 6. Use the slider under the minimap to Zoom in (set value over 0)
@@ -87,7 +91,7 @@ Welcome to the Cities Test Plan wiki!
 ##Test: Dynamic Cities Population when outside of the town
 1. Run the game
 2. Use this seed yDwJHXSkqpr3gfvgtWtRtuOO5it8X5Yy
-3. Walk over to a city
+3. Walk over to a city at x(-225.89091) y(54.236347) z(-150.65865)
 4. Set world time dilation to 50 by using setTimeDilation 50 in the command prompt
 5. Check if world population increases
 6. Monitor population increase for 2 day cycles
@@ -99,7 +103,7 @@ Welcome to the Cities Test Plan wiki!
 ##Test: Dynamic Cities Entering and leaving the town
 1. Run the game
 2. Use this seed yDwJHXSkqpr3gfvgtWtRtuOO5it8X5Yy
-3. Walk over to a city
+3. Walk over to a city at x(-225.89091) y(54.236347) z(-150.65865)
 4. Leave the town
 5. Check if you're outside of the blue area in the minimap
 6. Check if the leaving has been recorded in the in game Terminal
