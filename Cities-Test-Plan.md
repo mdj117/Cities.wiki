@@ -104,6 +104,7 @@ Welcome to the Cities Test Plan wiki!
 9. Check if the leaving has been recorded in the in game console
 10. Check Population growth
 11. Compare the original population (when in the city) vs when returning into the city
+12. For half a day cycle population growth should be 900
 
 ##Test: Dynamic Cities Entering and leaving the town
 1. Run the game
