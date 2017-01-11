@@ -16,20 +16,10 @@ Welcome to the Cities Test Plan wiki!
 ![image](https://cloud.githubusercontent.com/assets/16411499/21855967/3e35d3b6-d846-11e6-8a47-2bc348c19082.png)
 4. Check if city name is Oxpooldcaste
 
-##Test: Static Cities Buildings
-1. Run the game
-2. Use this as your seed ZXF3TOVp3yhvFgv35pTXP1dCHXe3jD62
-3. Take a screenshot of different buildings
-4. Create a new issue on the module on github
-5. Upload the images to that issue
-
 ##Test: Static Cities Roads
 1. Run the game
 2. Use this as your seed ZXF3TOVp3yhvFgv35pTXP1dCHXe3jD62
 3. Follow the roads and check if they lead to a new town
-4. Take a screenshot of the new town and its name
-5. Create a new issue on the module on github
-6. Upload the images to that issue
 
 #Dynamic Cities
 
@@ -50,14 +40,6 @@ Welcome to the Cities Test Plan wiki!
 5. Build the world
 6. Walk over till you find a suitable piece of land near a water body (or a city) or ( x(-225.89091) y(54.236347) z(-150.65865))
 7. Check if the city's population (The number) is changing
-
-##Test: Dynamic Cities Structures
-1. Run the game
-2. Use this seed yDwJHXSkqpr3gfvgtWtRtuOO5it8X5Yy
-3. Walk around a city and wait till its population is atleast 100
-4. Take a screenshot of the different buildings
-5. Create a new issue on the module on github
-6. Upload the images to that issue
 
 ##Test: Dynamic Cities Population
 1. Run the game
