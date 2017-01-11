@@ -44,7 +44,7 @@ Welcome to the Cities Test Plan wiki!
 ##Test: Dynamic Cities Population
 1. Run the game
 2. Use this seed yDwJHXSkqpr3gfvgtWtRtuOO5it8X5Yy
-3. Walk over to a city
+3. Walk over to the city at x(-225.89091) y(54.236347) z(-150.65865))
 4. Set world time dilation to 100 by using setTimeDilation 100 in the in game console
 5. Check if world population increases
 6. Monitor population increase for 7 day cycles
