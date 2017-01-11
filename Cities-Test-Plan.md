@@ -41,20 +41,20 @@ Welcome to the Cities Test Plan wiki!
 1. Run the game (gradlew game)
 2. Activate the Medieval cities and Dynamic Cities module
 3. Use the Medieval Gameplay template
-4. Use this seed
+4. Use this seed yDwJHXSkqpr3gfvgtWtRtuOO5it8X5Yy
 5. Build the world
 6. Walk over till you find a suitable piece of land near a water body (or a city)
 7. Check if the city's population (The number) is changing
 
 ##Test: Dynamic Cities Structures
 1. Run the game
-2. Use this seed
+2. Use this seed yDwJHXSkqpr3gfvgtWtRtuOO5it8X5Yy
 3. Walk around a city and wait till its population is atleast 100
 4. Take a screenshot of the different buildings
 
 ##Test: Dynamic Cities Population
 1. Run the game
-2. Use this seed
+2. Use this seed yDwJHXSkqpr3gfvgtWtRtuOO5it8X5Yy
 3. Walk over to a city
 4. Set world time dilation to 50 by using setTimeDilation 50 in the command prompt
 5. Check if world population increases
@@ -62,14 +62,14 @@ Welcome to the Cities Test Plan wiki!
 
 ##Test: Dynamic Cities Minimap (Visible)
 1. Run the game
-2. Use this seed
+2. Use this seed yDwJHXSkqpr3gfvgtWtRtuOO5it8X5Yy
 3. Walk over to a city
 4. Check if the blue circle is visible on the minimap where the city should be
 5. Check if the blue circle increases over time (2 day cycles atleast)
 
 ##Test: Dynamic Cities Minimap (Zooming)
 1. Run the game
-2. Use this seed
+2. Use this seed yDwJHXSkqpr3gfvgtWtRtuOO5it8X5Yy
 3. Walk over to a city
 4. Check if the blue circle is visible on the minimap where the city should be
 5. Check if the blue circle increases over time (2 day cycles atleast)
@@ -78,7 +78,7 @@ Welcome to the Cities Test Plan wiki!
 
 ##Test: Dynamic Cities Population when outside of the town
 1. Run the game
-2. Use this seed
+2. Use this seed yDwJHXSkqpr3gfvgtWtRtuOO5it8X5Yy
 3. Walk over to a city
 4. Set world time dilation to 50 by using setTimeDilation 50 in the command prompt
 5. Check if world population increases
@@ -90,7 +90,7 @@ Welcome to the Cities Test Plan wiki!
 
 ##Test: Dynamic Cities Entering and leaving the town
 1. Run the game
-2. Use this seed
+2. Use this seed yDwJHXSkqpr3gfvgtWtRtuOO5it8X5Yy
 3. Walk over to a city
 4. Leave the town
 5. Check if you're outside of the blue area in the minimap
