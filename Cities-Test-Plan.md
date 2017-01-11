@@ -48,7 +48,7 @@ Welcome to the Cities Test Plan wiki!
 3. Use the Medieval Gameplay template
 4. Use this seed yDwJHXSkqpr3gfvgtWtRtuOO5it8X5Yy
 5. Build the world
-6. Walk over till you find a suitable piece of land near a water body (or a city)
+6. Walk over till you find a suitable piece of land near a water body (or a city) or ( x(-225.89091) y(54.236347) z(-150.65865))
 7. Check if the city's population (The number) is changing
 
 ##Test: Dynamic Cities Structures
@@ -86,7 +86,9 @@ Welcome to the Cities Test Plan wiki!
 4. Check if the blue circle is visible on the minimap where the city should be
 5. Check if the blue circle increases over time (2 day cycles atleast)
 6. Use the slider under the minimap to Zoom in (set value over 0)
-7. Use the slider under the minimap to Zoom out (set value less than 0)
+7. Blue circle should enlarge
+8. Use the slider under the minimap to Zoom out (set value less than 0)
+9. Blue circle should shrink
 
 ##Test: Dynamic Cities Population when outside of the town
 1. Run the game
@@ -99,6 +101,7 @@ Welcome to the Cities Test Plan wiki!
 8. Check if you're outside of the blue area in the minimap
 9. Check if the leaving has been recorded in the in game Terminal
 10. Check Population growth
+11. Compare the original population (when in the city) vs when returning into the city
 
 ##Test: Dynamic Cities Entering and leaving the town
 1. Run the game
