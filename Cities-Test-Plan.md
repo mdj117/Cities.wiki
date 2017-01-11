@@ -99,7 +99,7 @@ Welcome to the Cities Test Plan wiki!
 6. Monitor population increase for 2 day cycles
 7. Leave the town
 8. Check if you're outside of the blue area in the minimap
-9. Check if the leaving has been recorded in the in game Terminal
+9. Check if the leaving has been recorded in the in game console
 10. Check Population growth
 11. Compare the original population (when in the city) vs when returning into the city
 
@@ -109,7 +109,7 @@ Welcome to the Cities Test Plan wiki!
 3. Walk over to a city at x(-225.89091) y(54.236347) z(-150.65865)
 4. Leave the town
 5. Check if you're outside of the blue area in the minimap
-6. Check if the leaving has been recorded in the in game Terminal
+6. Check if the leaving has been recorded in the in game console
 7. Enter the town
 8. Check if you're inside of the blue area in the minimap
-9. Check if the entering has been recorded in the in game Terminal
+9. Check if the entering has been recorded in the in game console
