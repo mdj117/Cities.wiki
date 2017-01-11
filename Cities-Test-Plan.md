@@ -56,6 +56,8 @@ Welcome to the Cities Test Plan wiki!
 2. Use this seed yDwJHXSkqpr3gfvgtWtRtuOO5it8X5Yy
 3. Walk around a city and wait till its population is atleast 100
 4. Take a screenshot of the different buildings
+5. Create a new issue on the module on github
+6. Upload the images to that issue
 
 ##Test: Dynamic Cities Population
 1. Run the game
